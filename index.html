@@ -48,7 +48,10 @@
   ol.steps li::before { content:counter(s); position:absolute; left:0; top:0; width:36px; height:36px; border-radius:50%; background:var(--tan); color:#15120e; font:700 18px/36px Oswald, sans-serif; text-align:center; }
   ol.steps b { display:block; font-size:17px; }
   ol.steps span { color:var(--mute); font-size:15px; }
-  .apps .card a.btn { margin-top:16px; }
+  .apps .card a.btn { margin-top:12px; }
+  .qr { display:flex; gap:14px; align-items:center; margin-top:18px; }
+  .qr img { width:110px; height:110px; border-radius:6px; background:#fff; }
+  .qr span { color:var(--mute); font-size:14px; }
   .note { color:var(--mute); font-size:14px; margin-top:10px; }
   .order { text-align:center; }
   .order .lead { margin:0 auto 26px; }
@@ -120,8 +123,11 @@
   <div class="grid">
     <div class="card">
       <h3>iPhone</h3>
-      <p>Install Apple's free <b>TestFlight</b> app from the App Store, then tap the link below on your iPhone and tap Install.</p>
-      <a class="btn ghost" href="https://testflight.apple.com/join/uYNHeyzU">Get it on TestFlight</a>
+      <p><b>Step 1.</b> Install Apple's free TestFlight app.</p>
+      <a class="btn ghost" href="https://apps.apple.com/app/testflight/id899247664">1. Get TestFlight</a>
+      <p style="margin-top:18px"><b>Step 2.</b> On your iPhone, tap below, then Accept and Install.</p>
+      <a class="btn solid" href="https://testflight.apple.com/join/uYNHeyzU">2. Install The Holdover</a>
+      <div class="qr"><img src="testflight-qr.png" alt="QR code for The Holdover on TestFlight"><span>On a computer? Scan this with your iPhone camera for step 2.</span></div>
     </div>
     <div class="card">
       <h3>Android</h3>
